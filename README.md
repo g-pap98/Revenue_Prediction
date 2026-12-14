@@ -2,7 +2,7 @@
 
 Predicting the revenue of short-term rental listings from property, location and review data.
 
-This was an individual university competition project. A baseline model was provided with high Mean Absolute Error (MAE), and the goal was to improve it.
+This was an individual university competition project. A baseline model was provided with a high Mean Absolute Error (MAE), and the goal was to improve on it. The dataset came from Kaggle, already split into training and test sets.
 
 ## Repository structure
 
